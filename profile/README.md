@@ -31,7 +31,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 - [site](https://github.com/moku-labs/site): PR #80 has red checks
 
 <details>
-<summary>Toolchain: 27 shared tools, 15 on more than one version, 25 behind npm</summary>
+<summary>Toolchain: 27 shared tools, 15 on more than one version, 26 behind npm</summary>
 
 | Tool | Accepted | npm | Used by | Not on it |
 | --- | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | globals | 17.4.0 | 17.14.0 | 11 | core 17.3.0 |
 | happy-dom | 20.14.5 | 21.0.4 | 2 | web 20.9.0 |
 | publint | 0.3.21 | 0.3.25 | 11 | core 0.3.17 |
-| sharp | 0.35.5 | 0.35.5 | 2 | game 0.34.5 |
+| sharp | 0.35.5 | 0.35.6 | 2 | game 0.34.5 |
 | typescript | 6.0.3 | 7.0.2 | 12 | site 7.0.2 |
 | wrangler | 4.103.0 | 4.169.0 | 2 | site 4.95.0 |
 | @vitest/coverage-istanbul | 4.0.18 | 5.1.2 | 12 | — |
@@ -66,7 +66,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 </details>
 
 <details>
-<summary>Runtime dependencies: 14 behind npm</summary>
+<summary>Runtime dependencies: 15 behind npm</summary>
 
 | Package | Repo | Version | npm |
 | --- | --- | --- | --- |
@@ -82,6 +82,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | preact | site | 10.29.2 | 11.2.0 |
 | preact-render-to-string | site | 6.6.0 | 6.8.3 |
 | satori | web | 0.19.1 | 0.63.2 |
+| sharp | ai | 0.35.5 | 0.35.6 |
 | shiki | web | 3.22.0 | 4.6.0 |
 | unist-util-visit | web | 5.1.0 | 5.2.0 |
 
