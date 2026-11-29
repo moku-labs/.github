@@ -27,6 +27,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 - [claude](https://github.com/moku-labs/claude): PR #98 is green and not merged
 - [demos](https://github.com/moku-labs/demos): PR #88 has red checks
 - [editor](https://github.com/moku-labs/editor): PR #72 has red checks
+- [game](https://github.com/moku-labs/game): PR #264 is green and not merged
 - [native](https://github.com/moku-labs/native): PR #31 is green and not merged
 - [site](https://github.com/moku-labs/site): PR #75 is green and not merged
 - [site](https://github.com/moku-labs/site): PR #80 has red checks
