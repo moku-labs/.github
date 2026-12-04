@@ -7,22 +7,24 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 <!-- fleet:start -->
 | Repo | CI | Release | Tag | npm | Not released | PRs | Old pins |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ai](https://github.com/moku-labs/ai) | [🟢](https://github.com/moku-labs/ai/actions) | [🟢](https://github.com/moku-labs/ai/actions/workflows/publish.yml) | [v0.16.19](https://github.com/moku-labs/ai/releases/tag/v0.16.19) | 0.16.19 | 0 | [0](https://github.com/moku-labs/ai/pulls) | — |
-| [ci](https://github.com/moku-labs/ci) | [🟢](https://github.com/moku-labs/ci/actions) | [🟢](https://github.com/moku-labs/ci/actions/workflows/publish.yml) | [v1.5.10](https://github.com/moku-labs/ci/releases/tag/v1.5.10) | 1.5.10 | 0 | [0](https://github.com/moku-labs/ci/pulls) | — |
+| [ai](https://github.com/moku-labs/ai) | [🟢](https://github.com/moku-labs/ai/actions) | [🟢](https://github.com/moku-labs/ai/actions/workflows/publish.yml) | [v0.16.19](https://github.com/moku-labs/ai/releases/tag/v0.16.19) | 0.16.19 | 0 | [0](https://github.com/moku-labs/ai/pulls) | ci 1.5.10 |
+| [ci](https://github.com/moku-labs/ci) | [🟡](https://github.com/moku-labs/ci/actions) | [🟢](https://github.com/moku-labs/ci/actions/workflows/publish.yml) | [v1.5.11](https://github.com/moku-labs/ci/releases/tag/v1.5.11) | 1.5.11 | 0 | [0](https://github.com/moku-labs/ci/pulls) | — |
 | [claude](https://github.com/moku-labs/claude) | [🟢](https://github.com/moku-labs/claude/actions) | — | — | — | — | [0](https://github.com/moku-labs/claude/pulls) | — |
-| [common](https://github.com/moku-labs/common) | [🟢](https://github.com/moku-labs/common/actions) | [🟢](https://github.com/moku-labs/common/actions/workflows/publish.yml) | [v0.3.12](https://github.com/moku-labs/common/releases/tag/v0.3.12) | 0.3.12 | 0 | [0](https://github.com/moku-labs/common/pulls) | — |
-| [core](https://github.com/moku-labs/core) | [🟢](https://github.com/moku-labs/core/actions) | [🟢](https://github.com/moku-labs/core/actions/workflows/publish.yml) | [v1.7.6](https://github.com/moku-labs/core/releases/tag/v1.7.6) | 1.7.6 | 0 | [0](https://github.com/moku-labs/core/pulls) | — |
+| [common](https://github.com/moku-labs/common) | [🟢](https://github.com/moku-labs/common/actions) | [🟢](https://github.com/moku-labs/common/actions/workflows/publish.yml) | [v0.3.12](https://github.com/moku-labs/common/releases/tag/v0.3.12) | 0.3.12 | 0 | [0](https://github.com/moku-labs/common/pulls) | ci 1.5.10 |
+| [core](https://github.com/moku-labs/core) | [🟢](https://github.com/moku-labs/core/actions) | [🟢](https://github.com/moku-labs/core/actions/workflows/publish.yml) | [v1.7.6](https://github.com/moku-labs/core/releases/tag/v1.7.6) | 1.7.6 | 0 | [0](https://github.com/moku-labs/core/pulls) | ci 1.5.10 |
 | [demos](https://github.com/moku-labs/demos) | [🟢](https://github.com/moku-labs/demos/actions) | — | — | — | — | [0](https://github.com/moku-labs/demos/pulls) | — |
-| [editor](https://github.com/moku-labs/editor) | [🟢](https://github.com/moku-labs/editor/actions) | [🟢](https://github.com/moku-labs/editor/actions/workflows/publish.yml) | [v0.10.30](https://github.com/moku-labs/editor/releases/tag/v0.10.30) | 0.10.30 | 0 | [0](https://github.com/moku-labs/editor/pulls) | — |
-| [game](https://github.com/moku-labs/game) | [🟢](https://github.com/moku-labs/game/actions) | [🟢](https://github.com/moku-labs/game/actions/workflows/publish.yml) | [v0.15.225](https://github.com/moku-labs/game/releases/tag/v0.15.225) | 0.15.225 | 0 | [2](https://github.com/moku-labs/game/pulls) | — |
-| [native](https://github.com/moku-labs/native) | [🟢](https://github.com/moku-labs/native/actions) | [🟢](https://github.com/moku-labs/native/actions/workflows/publish.yml) | [v0.3.19](https://github.com/moku-labs/native/releases/tag/v0.3.19) | 0.3.19 | 0 | [0](https://github.com/moku-labs/native/pulls) | — |
-| [room](https://github.com/moku-labs/room) | [🟢](https://github.com/moku-labs/room/actions) | [🟢](https://github.com/moku-labs/room/actions/workflows/publish.yml) | [v0.8.18](https://github.com/moku-labs/room/releases/tag/v0.8.18) | 0.8.18 | 0 | [0](https://github.com/moku-labs/room/pulls) | — |
-| [site](https://github.com/moku-labs/site) | [🟢](https://github.com/moku-labs/site/actions) | — | — | — | — | [0](https://github.com/moku-labs/site/pulls) | editor 0.10.27, game 0.15.220 |
+| [editor](https://github.com/moku-labs/editor) | [🟢](https://github.com/moku-labs/editor/actions) | [🟢](https://github.com/moku-labs/editor/actions/workflows/publish.yml) | [v0.10.30](https://github.com/moku-labs/editor/releases/tag/v0.10.30) | 0.10.30 | 0 | [0](https://github.com/moku-labs/editor/pulls) | ci 1.5.10 |
+| [game](https://github.com/moku-labs/game) | [🟢](https://github.com/moku-labs/game/actions) | [🟢](https://github.com/moku-labs/game/actions/workflows/publish.yml) | [v0.15.228](https://github.com/moku-labs/game/releases/tag/v0.15.228) | 0.15.228 | 0 | [0](https://github.com/moku-labs/game/pulls) | ci 1.5.10 |
+| [native](https://github.com/moku-labs/native) | [🟢](https://github.com/moku-labs/native/actions) | [🟢](https://github.com/moku-labs/native/actions/workflows/publish.yml) | [v0.3.19](https://github.com/moku-labs/native/releases/tag/v0.3.19) | 0.3.19 | 0 | [0](https://github.com/moku-labs/native/pulls) | ci 1.5.10 |
+| [room](https://github.com/moku-labs/room) | [🟢](https://github.com/moku-labs/room/actions) | [🟢](https://github.com/moku-labs/room/actions/workflows/publish.yml) | [v0.8.18](https://github.com/moku-labs/room/releases/tag/v0.8.18) | 0.8.18 | 0 | [0](https://github.com/moku-labs/room/pulls) | ci 1.5.10 |
+| [site](https://github.com/moku-labs/site) | [🟢](https://github.com/moku-labs/site/actions) | — | — | — | — | [1 (1 bot)](https://github.com/moku-labs/site/pulls) | ci 1.5.10, editor 0.10.27, game 0.15.220 |
 | [system](https://github.com/moku-labs/system) | [🟢](https://github.com/moku-labs/system/actions) | [🟢](https://github.com/moku-labs/system/actions/workflows/publish.yml) | [v0.3.8](https://github.com/moku-labs/system/releases/tag/v0.3.8) | 0.3.8 | 0 | [0](https://github.com/moku-labs/system/pulls) | — |
-| [web](https://github.com/moku-labs/web) | [🟢](https://github.com/moku-labs/web/actions) | [🟢](https://github.com/moku-labs/web/actions/workflows/publish.yml) | [v2.4.29](https://github.com/moku-labs/web/releases/tag/v2.4.29) | 2.4.29 | 0 | [0](https://github.com/moku-labs/web/pulls) | — |
-| [worker](https://github.com/moku-labs/worker) | [🟢](https://github.com/moku-labs/worker/actions) | [🟢](https://github.com/moku-labs/worker/actions/workflows/publish.yml) | [v0.20.11](https://github.com/moku-labs/worker/releases/tag/v0.20.11) | 0.20.11 | 0 | [0](https://github.com/moku-labs/worker/pulls) | — |
+| [web](https://github.com/moku-labs/web) | [🟢](https://github.com/moku-labs/web/actions) | [🟢](https://github.com/moku-labs/web/actions/workflows/publish.yml) | [v2.4.29](https://github.com/moku-labs/web/releases/tag/v2.4.29) | 2.4.29 | 0 | [0](https://github.com/moku-labs/web/pulls) | ci 1.5.10 |
+| [worker](https://github.com/moku-labs/worker) | [🟢](https://github.com/moku-labs/worker/actions) | [🟢](https://github.com/moku-labs/worker/actions/workflows/publish.yml) | [v0.20.11](https://github.com/moku-labs/worker/releases/tag/v0.20.11) | 0.20.11 | 0 | [0](https://github.com/moku-labs/worker/pulls) | ci 1.5.10 |
 
-Nothing waits.
+**Waits for a person**
+
+- [site](https://github.com/moku-labs/site): PR #86 is green and not merged
 
 <details>
 <summary>Toolchain: 27 shared tools, 15 on more than one version, 26 behind npm</summary>
@@ -37,7 +39,7 @@ Nothing waits.
 | @playwright/test | 1.64.1 | 1.65.2 | 3 | editor 1.63.0, room 1.61.0 |
 | @types/bun | 1.4.2 | 1.4.5 | 12 | ci 1.3.14 |
 | eslint | 9.39.3 | 10.16.0 | 11 | core 9 |
-| eslint-plugin-jsdoc | 62.6.0 | 65.7.0 | 12 | site 65.1.0 |
+| eslint-plugin-jsdoc | 62.6.0 | 65.7.1 | 12 | site 65.1.0 |
 | globals | 17.4.0 | 17.15.0 | 11 | core 17.3.0 |
 | happy-dom | 20.14.5 | 21.0.4 | 2 | web 20.9.0 |
 | publint | 0.3.21 | 0.3.25 | 11 | core 0.3.17 |
