@@ -8,7 +8,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | Repo | CI | Release | Tag | npm | Not released | PRs | Old pins |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [ai](https://github.com/moku-labs/ai) | [🟢](https://github.com/moku-labs/ai/actions) | [🟢](https://github.com/moku-labs/ai/actions/workflows/publish.yml) | [v0.16.22](https://github.com/moku-labs/ai/releases/tag/v0.16.22) | 0.16.22 | 0 | [0](https://github.com/moku-labs/ai/pulls) | — |
-| [analytics](https://github.com/moku-labs/analytics) | [🟢](https://github.com/moku-labs/analytics/actions) | [🟢](https://github.com/moku-labs/analytics/actions/workflows/publish.yml) | [v0.0.5](https://github.com/moku-labs/analytics/releases/tag/v0.0.5) | 0.0.5 | 0 | [0](https://github.com/moku-labs/analytics/pulls) | game 0.15.256 |
+| [analytics](https://github.com/moku-labs/analytics) | [🟢](https://github.com/moku-labs/analytics/actions) | [🟢](https://github.com/moku-labs/analytics/actions/workflows/publish.yml) | [v0.0.5](https://github.com/moku-labs/analytics/releases/tag/v0.0.5) | 0.0.5 | 0 | [0](https://github.com/moku-labs/analytics/pulls) | — |
 | [ci](https://github.com/moku-labs/ci) | [🟢](https://github.com/moku-labs/ci/actions) | [🟢](https://github.com/moku-labs/ci/actions/workflows/publish.yml) | [v1.5.12](https://github.com/moku-labs/ci/releases/tag/v1.5.12) | 1.5.12 | 0 | [0](https://github.com/moku-labs/ci/pulls) | — |
 | [claude](https://github.com/moku-labs/claude) | [🟢](https://github.com/moku-labs/claude/actions) | — | — | — | — | [3 (1 red)](https://github.com/moku-labs/claude/pulls) | — |
 | [common](https://github.com/moku-labs/common) | [🟢](https://github.com/moku-labs/common/actions) | [🟢](https://github.com/moku-labs/common/actions/workflows/publish.yml) | [v0.3.12](https://github.com/moku-labs/common/releases/tag/v0.3.12) | 0.3.12 | 0 | [0](https://github.com/moku-labs/common/pulls) | — |
@@ -53,7 +53,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | sharp | 0.35.5 | 0.35.6 | 2 | game 0.34.5 |
 | tsdown | 0.22.1 | 0.23.9 | 12 | analytics 0.23.0 |
 | typescript | 6.0.3 | 7.0.2 | 13 | analytics 7.0.2, site 7.0.2 |
-| wrangler | 4.103.0 | 4.172.0 | 2 | site 4.95.0 |
+| wrangler | 4.103.0 | 4.172.1 | 2 | site 4.95.0 |
 | @vitest/coverage-istanbul | 4.0.18 | 5.1.2 | 13 | — |
 | bun | 1.4.3 | 1.4.5 | 12 | — |
 | eslint-config-biome | 2.1.3 | 2.1.3 | 11 | — |
