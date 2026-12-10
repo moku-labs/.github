@@ -8,7 +8,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | Repo | CI | Release | Tag | npm | Not released | PRs | Old pins |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [ai](https://github.com/moku-labs/ai) | [🟢](https://github.com/moku-labs/ai/actions) | [🟢](https://github.com/moku-labs/ai/actions/workflows/publish.yml) | [v0.16.23](https://github.com/moku-labs/ai/releases/tag/v0.16.23) | 0.16.23 | 0 | [0](https://github.com/moku-labs/ai/pulls) | — |
-| [analytics](https://github.com/moku-labs/analytics) | [🟢](https://github.com/moku-labs/analytics/actions) | [🟢](https://github.com/moku-labs/analytics/actions/workflows/publish.yml) | [v0.0.5](https://github.com/moku-labs/analytics/releases/tag/v0.0.5) | 0.0.5 | 0 | [0](https://github.com/moku-labs/analytics/pulls) | — |
+| [analytics](https://github.com/moku-labs/analytics) | [🟢](https://github.com/moku-labs/analytics/actions) | [🟢](https://github.com/moku-labs/analytics/actions/workflows/publish.yml) | [v0.0.6](https://github.com/moku-labs/analytics/releases/tag/v0.0.6) | 0.0.6 | 0 | [1](https://github.com/moku-labs/analytics/pulls) | — |
 | [ci](https://github.com/moku-labs/ci) | [🟢](https://github.com/moku-labs/ci/actions) | [🟢](https://github.com/moku-labs/ci/actions/workflows/publish.yml) | [v1.5.12](https://github.com/moku-labs/ci/releases/tag/v1.5.12) | 1.5.12 | 0 | [0](https://github.com/moku-labs/ci/pulls) | — |
 | [claude](https://github.com/moku-labs/claude) | [🟢](https://github.com/moku-labs/claude/actions) | — | — | — | — | [3 (1 red)](https://github.com/moku-labs/claude/pulls) | — |
 | [common](https://github.com/moku-labs/common) | [🟢](https://github.com/moku-labs/common/actions) | [🟢](https://github.com/moku-labs/common/actions/workflows/publish.yml) | [v0.3.12](https://github.com/moku-labs/common/releases/tag/v0.3.12) | 0.3.12 | 0 | [0](https://github.com/moku-labs/common/pulls) | — |
@@ -78,11 +78,11 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | feed | web | 5.2.0 | 6.0.0 |
 | immer | game | 11.1.18 | 11.2.14 |
 | maxrects-packer | game | 2.7.3 | 3.0.0 |
-| openai | ai | ^6.45.0 | 7.71.0 |
+| openai | ai | ^6.45.0 | 7.72.0 |
 | p-limit | web | 6.2.0 | 7.3.3 |
 | preact | editor | 10.29.8 | 11.3.0 |
 | preact | site | 10.29.2 | 11.3.0 |
-| preact-render-to-string | site | 6.6.0 | 6.8.3 |
+| preact-render-to-string | site | 6.6.0 | 6.8.4 |
 | satori | web | 0.19.1 | 0.64.3 |
 | sharp | ai | 0.35.5 | 0.35.6 |
 | shiki | web | 3.22.0 | 4.6.1 |
