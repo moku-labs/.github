@@ -51,7 +51,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | sharp | 0.35.5 | 0.35.6 | 2 | game 0.34.5 |
 | tsdown | 0.22.1 | 0.23.10 | 12 | analytics 0.23.0 |
 | typescript | 6.0.3 | 7.0.2 | 13 | analytics 7.0.2, site 7.0.2 |
-| wrangler | 4.103.0 | 4.174.0 | 2 | site 4.95.0 |
+| wrangler | 4.103.0 | 4.175.0 | 2 | site 4.95.0 |
 | @vitest/coverage-istanbul | 4.0.18 | 5.1.2 | 13 | — |
 | bun | 1.4.3 | 1.4.5 | 12 | — |
 | eslint-config-biome | 2.1.3 | 2.6.12 | 11 | — |
@@ -74,9 +74,9 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | better-sqlite3 | ai | 12.11.1 | 13.2.0 |
 | elkjs | editor | 0.12.0 | 0.12.2 |
 | feed | web | 5.2.0 | 6.0.0 |
-| immer | game | 11.1.18 | 11.2.14 |
+| immer | game | 11.1.18 | 11.2.15 |
 | maxrects-packer | game | 2.7.3 | 3.0.0 |
-| openai | ai | ^6.45.0 | 7.76.0 |
+| openai | ai | ^6.45.0 | 7.77.0 |
 | p-limit | web | 6.2.0 | 7.3.3 |
 | preact | editor | 10.29.8 | 11.3.0 |
 | preact | site | 10.29.2 | 11.3.0 |
