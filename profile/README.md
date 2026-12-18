@@ -50,8 +50,8 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | publint | 0.3.21 | 0.3.25 | 12 | core 0.3.17 |
 | sharp | 0.35.5 | 0.35.6 | 2 | game 0.34.5 |
 | tsdown | 0.22.1 | 0.23.10 | 12 | analytics 0.23.0 |
-| typescript | 6.0.3 | 7.0.2 | 13 | analytics 7.0.2, site 7.0.2 |
-| wrangler | 4.103.0 | 4.175.0 | 2 | site 4.95.0 |
+| typescript | 6.0.3 | 7.1.2 | 13 | analytics 7.0.2, site 7.0.2 |
+| wrangler | 4.103.0 | 4.176.0 | 2 | site 4.95.0 |
 | @vitest/coverage-istanbul | 4.0.18 | 5.1.2 | 13 | — |
 | bun | 1.4.3 | 1.4.5 | 12 | — |
 | eslint-config-biome | 2.1.3 | 2.6.12 | 11 | — |
