@@ -7,7 +7,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 <!-- fleet:start -->
 | Repo | CI | Release | Tag | npm | Not released | PRs | Old pins |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ai](https://github.com/moku-labs/ai) | [🟢](https://github.com/moku-labs/ai/actions) | [🟢](https://github.com/moku-labs/ai/actions/workflows/publish.yml) | [v0.16.32](https://github.com/moku-labs/ai/releases/tag/v0.16.32) | 0.16.32 | 0 | [0](https://github.com/moku-labs/ai/pulls) | — |
+| [ai](https://github.com/moku-labs/ai) | [🟢](https://github.com/moku-labs/ai/actions) | [🟢](https://github.com/moku-labs/ai/actions/workflows/publish.yml) | [v0.16.33](https://github.com/moku-labs/ai/releases/tag/v0.16.33) | 0.16.33 | 0 | [0](https://github.com/moku-labs/ai/pulls) | — |
 | [analytics](https://github.com/moku-labs/analytics) | [🟢](https://github.com/moku-labs/analytics/actions) | [🟢](https://github.com/moku-labs/analytics/actions/workflows/publish.yml) | [v0.0.17](https://github.com/moku-labs/analytics/releases/tag/v0.0.17) | 0.0.17 | 0 | [1 (1 red, 1 bot)](https://github.com/moku-labs/analytics/pulls) | common 0.3.12, game 0.15.264, worker 0.20.11 |
 | [ci](https://github.com/moku-labs/ci) | [🟢](https://github.com/moku-labs/ci/actions) | [🟢](https://github.com/moku-labs/ci/actions/workflows/publish.yml) | [v1.5.12](https://github.com/moku-labs/ci/releases/tag/v1.5.12) | 1.5.12 | 0 | [0](https://github.com/moku-labs/ci/pulls) | — |
 | [claude](https://github.com/moku-labs/claude) | [🟢](https://github.com/moku-labs/claude/actions) | — | — | — | — | [0](https://github.com/moku-labs/claude/pulls) | — |
@@ -43,7 +43,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | @playwright/test | 1.64.1 | 1.66.1 | 3 | editor 1.63.0, room 1.61.0 |
 | @types/bun | 1.4.2 | 1.4.5 | 13 | ci 1.3.14 |
 | eslint | 9.39.3 | 10.17.0 | 11 | core 9 |
-| eslint-plugin-jsdoc | 62.6.0 | 65.8.6 | 13 | analytics 65.1.0, site 65.1.0 |
+| eslint-plugin-jsdoc | 62.6.0 | 65.8.7 | 13 | analytics 65.1.0, site 65.1.0 |
 | globals | 17.4.0 | 17.15.0 | 11 | core 17.3.0 |
 | happy-dom | 20.14.5 | 21.0.4 | 2 | web 20.9.0 |
 | pixi.js | 8.22.0 | 8.23.0 | 3 | analytics 8.23.0 |
