@@ -53,7 +53,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | typescript | 6.0.3 | 7.1.2 | 13 | analytics 7.0.2, site 7.0.2 |
 | wrangler | 4.103.0 | 4.176.0 | 2 | site 4.95.0 |
 | @vitest/coverage-istanbul | 4.0.18 | 5.1.2 | 13 | — |
-| bun | 1.4.3 | 1.4.5 | 12 | — |
+| bun | 1.4.3 | 1.5.0 | 12 | — |
 | eslint-config-biome | 2.1.3 | 2.6.12 | 11 | — |
 | eslint-plugin-sonarjs | 4.0.0 | 4.2.3 | 11 | — |
 | eslint-plugin-unicorn | 63.0.0 | 81.0.2 | 13 | — |
