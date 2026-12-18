@@ -46,7 +46,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | eslint-plugin-jsdoc | 62.6.0 | 65.8.7 | 13 | analytics 65.1.0, site 65.1.0 |
 | globals | 17.4.0 | 17.15.0 | 11 | core 17.3.0 |
 | happy-dom | 20.14.5 | 21.0.4 | 2 | web 20.9.0 |
-| pixi.js | 8.22.0 | 8.23.0 | 3 | analytics 8.23.0 |
+| pixi.js | 8.22.0 | 8.24.0 | 3 | analytics 8.23.0 |
 | publint | 0.3.21 | 0.3.25 | 12 | core 0.3.17 |
 | sharp | 0.35.5 | 0.35.6 | 2 | game 0.34.5 |
 | tsdown | 0.22.1 | 0.23.10 | 12 | analytics 0.23.0 |
@@ -76,7 +76,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | feed | web | 5.2.0 | 6.0.0 |
 | immer | game | 11.1.18 | 11.2.15 |
 | maxrects-packer | game | 2.7.3 | 3.0.0 |
-| openai | ai | ^6.45.0 | 7.77.0 |
+| openai | ai | ^6.45.0 | 7.79.0 |
 | p-limit | web | 6.2.0 | 7.3.3 |
 | preact | editor | 10.29.8 | 11.3.0 |
 | preact | site | 10.29.2 | 11.3.0 |
