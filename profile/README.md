@@ -39,7 +39,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | @arethetypeswrong/core | 0.18.3 | 0.18.5 | 10 | core 0.18.2 |
 | @axe-core/playwright | 4.14.0 | 4.14.1 | 2 | editor 4.13.0 |
 | @biomejs/biome | 2.4.16 | 2.6.11 | 13 | core 2.4.2 |
-| @cloudflare/workers-types | 5.20261203.1 | 5.20261216.1 | 3 | room 4.20260621.1, worker 4.20260617.1 |
+| @cloudflare/workers-types | 5.20261203.1 | 5.20261217.1 | 3 | room 4.20260621.1, worker 4.20260617.1 |
 | @playwright/test | 1.64.1 | 1.66.1 | 3 | editor 1.63.0, room 1.61.0 |
 | @types/bun | 1.4.2 | 1.4.5 | 13 | ci 1.3.14 |
 | eslint | 9.39.3 | 10.17.0 | 11 | core 9 |
@@ -81,7 +81,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | preact | editor | 10.29.8 | 11.3.0 |
 | preact | site | 10.29.2 | 11.3.0 |
 | preact-render-to-string | site | 6.6.0 | 6.8.4 |
-| satori | web | 0.19.1 | 0.67.0 |
+| satori | web | 0.19.1 | 0.67.1 |
 | sharp | ai | 0.35.5 | 0.35.6 |
 | shiki | web | 3.22.0 | 4.6.1 |
 | unist-util-visit | web | 5.1.0 | 5.2.0 |
