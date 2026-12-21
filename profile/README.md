@@ -43,7 +43,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | @playwright/test | 1.64.1 | 1.66.1 | 3 | editor 1.63.0, room 1.61.0 |
 | @types/bun | 1.4.2 | 1.5.0 | 13 | ci 1.3.14 |
 | eslint | 9.39.3 | 10.17.0 | 11 | core 9 |
-| eslint-plugin-jsdoc | 62.6.0 | 65.9.0 | 13 | analytics 65.1.0, site 65.1.0 |
+| eslint-plugin-jsdoc | 62.6.0 | 65.9.1 | 13 | analytics 65.1.0, site 65.1.0 |
 | globals | 17.4.0 | 17.15.0 | 11 | core 17.3.0 |
 | happy-dom | 20.14.5 | 21.0.4 | 2 | web 20.9.0 |
 | pixi.js | 8.22.0 | 8.24.0 | 3 | analytics 8.23.0 |
@@ -51,7 +51,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | sharp | 0.35.5 | 0.35.6 | 2 | game 0.34.5 |
 | tsdown | 0.22.1 | 0.23.11 | 12 | analytics 0.23.0 |
 | typescript | 6.0.3 | 7.1.2 | 13 | analytics 7.0.2, site 7.0.2 |
-| wrangler | 4.103.0 | 4.176.0 | 2 | site 4.95.0 |
+| wrangler | 4.103.0 | 4.176.1 | 2 | site 4.95.0 |
 | @vitest/coverage-istanbul | 4.0.18 | 5.1.2 | 13 | — |
 | bun | 1.4.3 | 1.5.0 | 12 | — |
 | eslint-config-biome | 2.1.3 | 2.6.12 | 11 | — |
@@ -60,7 +60,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | jiti | 2.6.1 | 2.7.0 | 11 | — |
 | lefthook | 2.1.1 | 2.3.3 | 12 | — |
 | oxlint | 1.86.0 | 1.98.0 | 3 | — |
-| typescript-eslint | 8.58.0 | 8.76.0 | 11 | — |
+| typescript-eslint | 8.58.0 | 8.77.0 | 11 | — |
 | vitest | 4.0.18 | 5.1.2 | 13 | — |
 
 </details>
