@@ -70,7 +70,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 
 | Package | Repo | Version | npm |
 | --- | --- | --- | --- |
-| @shikijs/rehype | web | 3.22.0 | 4.6.1 |
+| @shikijs/rehype | web | 3.22.0 | 4.6.2 |
 | better-sqlite3 | ai | 12.11.1 | 13.2.0 |
 | elkjs | editor | 0.12.0 | 0.12.2 |
 | feed | web | 5.2.0 | 6.0.0 |
@@ -83,7 +83,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | preact-render-to-string | site | 6.6.0 | 6.8.4 |
 | satori | web | 0.19.1 | 0.67.1 |
 | sharp | ai | 0.35.5 | 0.35.6 |
-| shiki | web | 3.22.0 | 4.6.1 |
+| shiki | web | 3.22.0 | 4.6.2 |
 | unist-util-visit | web | 5.1.0 | 5.2.0 |
 
 </details>
