@@ -15,7 +15,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | [core](https://github.com/moku-labs/core) | [🟢](https://github.com/moku-labs/core/actions) | [🟢](https://github.com/moku-labs/core/actions/workflows/publish.yml) | [v1.7.6](https://github.com/moku-labs/core/releases/tag/v1.7.6) | 1.7.6 | 0 | [0](https://github.com/moku-labs/core/pulls) | — |
 | [demos](https://github.com/moku-labs/demos) | [🟢](https://github.com/moku-labs/demos/actions) | — | — | — | — | [1 (1 bot)](https://github.com/moku-labs/demos/pulls) | — |
 | [editor](https://github.com/moku-labs/editor) | [🟢](https://github.com/moku-labs/editor/actions) | [🟢](https://github.com/moku-labs/editor/actions/workflows/publish.yml) | [v0.10.37](https://github.com/moku-labs/editor/releases/tag/v0.10.37) | 0.10.37 | 0 | [0](https://github.com/moku-labs/editor/pulls) | — |
-| [game](https://github.com/moku-labs/game) | [🟢](https://github.com/moku-labs/game/actions) | [🟢](https://github.com/moku-labs/game/actions/workflows/publish.yml) | [v0.15.280](https://github.com/moku-labs/game/releases/tag/v0.15.280) | 0.15.280 | 0 | [0](https://github.com/moku-labs/game/pulls) | — |
+| [game](https://github.com/moku-labs/game) | [🟢](https://github.com/moku-labs/game/actions) | [🟢](https://github.com/moku-labs/game/actions/workflows/publish.yml) | [v0.15.280](https://github.com/moku-labs/game/releases/tag/v0.15.280) | 0.15.280 | 0 | [1 (1 red)](https://github.com/moku-labs/game/pulls) | — |
 | [native](https://github.com/moku-labs/native) | [🟢](https://github.com/moku-labs/native/actions) | [🟢](https://github.com/moku-labs/native/actions/workflows/publish.yml) | [v0.3.31](https://github.com/moku-labs/native/releases/tag/v0.3.31) | 0.3.31 | 0 | [0](https://github.com/moku-labs/native/pulls) | — |
 | [room](https://github.com/moku-labs/room) | [🟢](https://github.com/moku-labs/room/actions) | [🟢](https://github.com/moku-labs/room/actions/workflows/publish.yml) | [v0.8.18](https://github.com/moku-labs/room/releases/tag/v0.8.18) | 0.8.18 | 0 | [0](https://github.com/moku-labs/room/pulls) | — |
 | [site](https://github.com/moku-labs/site) | [🟢](https://github.com/moku-labs/site/actions) | — | — | — | — | [1 (1 red, 1 bot)](https://github.com/moku-labs/site/pulls) | ai 0.16.19, ci 1.5.10, editor 0.10.27, game 0.15.220, native 0.3.19, system 0.3.8, worker 0.20.11, web 2.4.29 |
@@ -42,7 +42,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | @playwright/test | 1.64.1 | 1.66.1 | 3 | editor 1.63.0, room 1.61.0 |
 | @types/bun | 1.4.2 | 1.5.0 | 13 | ci 1.3.14 |
 | eslint | 9.39.3 | 10.17.0 | 11 | core 9 |
-| eslint-plugin-jsdoc | 62.6.0 | 65.9.1 | 13 | analytics 65.1.0, site 65.1.0 |
+| eslint-plugin-jsdoc | 62.6.0 | 65.9.2 | 13 | analytics 65.1.0, site 65.1.0 |
 | globals | 17.4.0 | 17.15.1 | 11 | core 17.3.0 |
 | happy-dom | 20.14.5 | 21.0.4 | 2 | web 20.9.0 |
 | pixi.js | 8.22.0 | 8.24.0 | 3 | analytics 8.23.0 |
@@ -50,7 +50,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | sharp | 0.35.5 | 0.35.6 | 2 | game 0.34.5 |
 | tsdown | 0.22.1 | 0.23.11 | 12 | analytics 0.23.0 |
 | typescript | 6.0.3 | 7.1.2 | 13 | analytics 7.0.2, site 7.0.2 |
-| wrangler | 4.103.0 | 4.176.2 | 2 | site 4.95.0 |
+| wrangler | 4.103.0 | 4.177.0 | 2 | site 4.95.0 |
 | @vitest/coverage-istanbul | 4.0.18 | 5.1.2 | 13 | — |
 | bun | 1.4.3 | 1.5.0 | 12 | — |
 | eslint-config-biome | 2.1.3 | 2.6.12 | 11 | — |
@@ -69,11 +69,11 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 
 | Package | Repo | Version | npm |
 | --- | --- | --- | --- |
-| @shikijs/rehype | web | 3.22.0 | 4.8.1 |
+| @shikijs/rehype | web | 3.22.0 | 4.8.2 |
 | better-sqlite3 | ai | 12.11.1 | 13.2.0 |
 | elkjs | editor | 0.12.0 | 0.12.2 |
 | feed | web | 5.2.0 | 6.0.0 |
-| immer | game | 11.1.18 | 11.2.16 |
+| immer | game | 11.1.18 | 11.2.26 |
 | maxrects-packer | game | 2.7.3 | 3.0.0 |
 | openai | ai | ^6.45.0 | 7.80.0 |
 | p-limit | web | 6.2.0 | 7.3.3 |
@@ -82,7 +82,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | preact-render-to-string | site | 6.6.0 | 6.8.4 |
 | satori | web | 0.19.1 | 0.67.1 |
 | sharp | ai | 0.35.5 | 0.35.6 |
-| shiki | web | 3.22.0 | 4.8.1 |
+| shiki | web | 3.22.0 | 4.8.2 |
 | unist-util-visit | web | 5.1.0 | 5.2.0 |
 
 </details>
