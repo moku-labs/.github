@@ -38,7 +38,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | @arethetypeswrong/core | 0.18.3 | 0.18.5 | 10 | core 0.18.2 |
 | @axe-core/playwright | 4.14.0 | 4.14.1 | 2 | editor 4.13.0 |
 | @biomejs/biome | 2.4.16 | 2.6.12 | 13 | core 2.4.2 |
-| @cloudflare/workers-types | 5.20261203.1 | 5.20261217.1 | 3 | room 4.20260621.1, worker 4.20260617.1 |
+| @cloudflare/workers-types | 5.20261203.1 | 5.20261223.1 | 3 | room 4.20260621.1, worker 4.20260617.1 |
 | @playwright/test | 1.64.1 | 1.66.1 | 3 | editor 1.63.0, room 1.61.0 |
 | @types/bun | 1.4.2 | 1.5.0 | 13 | ci 1.3.14 |
 | eslint | 9.39.3 | 10.17.0 | 11 | core 9 |
