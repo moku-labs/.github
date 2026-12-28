@@ -58,7 +58,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | eslint-plugin-unicorn | 63.0.0 | 81.0.2 | 13 | — |
 | jiti | 2.6.1 | 2.7.0 | 11 | — |
 | lefthook | 2.1.1 | 2.3.3 | 12 | — |
-| oxlint | 1.86.0 | 1.99.0 | 3 | — |
+| oxlint | 1.86.0 | 1.100.0 | 3 | — |
 | typescript-eslint | 8.58.0 | 8.77.0 | 11 | — |
 | vitest | 4.0.18 | 5.1.2 | 13 | — |
 
