@@ -15,7 +15,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | [core](https://github.com/moku-labs/core) | [🟢](https://github.com/moku-labs/core/actions) | [🟢](https://github.com/moku-labs/core/actions/workflows/publish.yml) | [v1.7.6](https://github.com/moku-labs/core/releases/tag/v1.7.6) | 1.7.6 | 0 | [0](https://github.com/moku-labs/core/pulls) | — |
 | [demos](https://github.com/moku-labs/demos) | [🟢](https://github.com/moku-labs/demos/actions) | — | — | — | — | [1 (1 bot)](https://github.com/moku-labs/demos/pulls) | — |
 | [editor](https://github.com/moku-labs/editor) | [🟢](https://github.com/moku-labs/editor/actions) | [🟢](https://github.com/moku-labs/editor/actions/workflows/publish.yml) | [v0.10.37](https://github.com/moku-labs/editor/releases/tag/v0.10.37) | 0.10.37 | 0 | [0](https://github.com/moku-labs/editor/pulls) | — |
-| [game](https://github.com/moku-labs/game) | [🟢](https://github.com/moku-labs/game/actions) | [🟢](https://github.com/moku-labs/game/actions/workflows/publish.yml) | [v0.15.280](https://github.com/moku-labs/game/releases/tag/v0.15.280) | 0.15.280 | 0 | [1 (1 red)](https://github.com/moku-labs/game/pulls) | native 0.3.31 |
+| [game](https://github.com/moku-labs/game) | [🟢](https://github.com/moku-labs/game/actions) | [🟢](https://github.com/moku-labs/game/actions/workflows/publish.yml) | [v0.15.281](https://github.com/moku-labs/game/releases/tag/v0.15.281) | 0.15.281 | 0 | [1 (1 red)](https://github.com/moku-labs/game/pulls) | — |
 | [native](https://github.com/moku-labs/native) | [🟢](https://github.com/moku-labs/native/actions) | [🟢](https://github.com/moku-labs/native/actions/workflows/publish.yml) | [v0.3.32](https://github.com/moku-labs/native/releases/tag/v0.3.32) | 0.3.32 | 0 | [0](https://github.com/moku-labs/native/pulls) | — |
 | [room](https://github.com/moku-labs/room) | [🟢](https://github.com/moku-labs/room/actions) | [🟢](https://github.com/moku-labs/room/actions/workflows/publish.yml) | [v0.8.18](https://github.com/moku-labs/room/releases/tag/v0.8.18) | 0.8.18 | 0 | [0](https://github.com/moku-labs/room/pulls) | — |
 | [site](https://github.com/moku-labs/site) | [🟢](https://github.com/moku-labs/site/actions) | — | — | — | — | [1 (1 red, 1 bot)](https://github.com/moku-labs/site/pulls) | ai 0.16.19, ci 1.5.10, editor 0.10.27, game 0.15.220, native 0.3.19, system 0.3.8, worker 0.20.11, web 2.4.29 |
@@ -80,7 +80,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | preact | editor | 10.29.8 | 11.3.0 |
 | preact | site | 10.29.2 | 11.3.0 |
 | preact-render-to-string | site | 6.6.0 | 6.8.4 |
-| satori | web | 0.19.1 | 0.67.1 |
+| satori | web | 0.19.1 | 0.67.2 |
 | sharp | ai | 0.35.5 | 0.35.6 |
 | shiki | web | 3.22.0 | 4.8.3 |
 | unist-util-visit | web | 5.1.0 | 5.2.0 |
