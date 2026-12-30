@@ -38,11 +38,11 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | @arethetypeswrong/core | 0.18.3 | 0.18.5 | 10 | core 0.18.2 |
 | @axe-core/playwright | 4.14.0 | 4.14.1 | 2 | editor 4.13.0 |
 | @biomejs/biome | 2.4.16 | 2.6.12 | 13 | core 2.4.2 |
-| @cloudflare/workers-types | 5.20261203.1 | 5.20261225.1 | 3 | room 4.20260621.1, worker 4.20260617.1 |
+| @cloudflare/workers-types | 5.20261203.1 | 5.20261227.1 | 3 | room 4.20260621.1, worker 4.20260617.1 |
 | @playwright/test | 1.64.1 | 1.66.1 | 3 | editor 1.63.0, room 1.61.0 |
 | @types/bun | 1.4.2 | 1.5.0 | 13 | ci 1.3.14 |
 | eslint | 9.39.3 | 10.17.0 | 11 | core 9 |
-| eslint-plugin-jsdoc | 62.6.0 | 65.10.4 | 13 | analytics 65.1.0, site 65.1.0 |
+| eslint-plugin-jsdoc | 62.6.0 | 65.11.0 | 13 | analytics 65.1.0, site 65.1.0 |
 | globals | 17.4.0 | 17.15.1 | 11 | core 17.3.0 |
 | happy-dom | 20.14.5 | 21.0.4 | 2 | web 20.9.0 |
 | pixi.js | 8.22.0 | 8.24.0 | 3 | analytics 8.23.0 |
