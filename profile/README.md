@@ -8,15 +8,15 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | Repo | CI | Release | Tag | npm | Not released | PRs | Old pins |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [ai](https://github.com/moku-labs/ai) | [🟢](https://github.com/moku-labs/ai/actions) | [🟢](https://github.com/moku-labs/ai/actions/workflows/publish.yml) | [v0.16.34](https://github.com/moku-labs/ai/releases/tag/v0.16.34) | 0.16.34 | 0 | [0](https://github.com/moku-labs/ai/pulls) | — |
-| [analytics](https://github.com/moku-labs/analytics) | [🟢](https://github.com/moku-labs/analytics/actions) | [🟢](https://github.com/moku-labs/analytics/actions/workflows/publish.yml) | [v0.0.17](https://github.com/moku-labs/analytics/releases/tag/v0.0.17) | 0.0.17 | 0 | [2 (1 red, 1 bot)](https://github.com/moku-labs/analytics/pulls) | common 0.3.12, game 0.15.264, worker 0.20.11 |
+| [analytics](https://github.com/moku-labs/analytics) | [🟢](https://github.com/moku-labs/analytics/actions) | [🟢](https://github.com/moku-labs/analytics/actions/workflows/publish.yml) | [v0.0.18](https://github.com/moku-labs/analytics/releases/tag/v0.0.18) | 0.0.18 | 0 | [1 (1 red, 1 bot)](https://github.com/moku-labs/analytics/pulls) | common 0.3.12, game 0.15.264, worker 0.20.11 |
 | [ci](https://github.com/moku-labs/ci) | [🟢](https://github.com/moku-labs/ci/actions) | [🟢](https://github.com/moku-labs/ci/actions/workflows/publish.yml) | [v1.5.12](https://github.com/moku-labs/ci/releases/tag/v1.5.12) | 1.5.12 | 0 | [0](https://github.com/moku-labs/ci/pulls) | — |
 | [claude](https://github.com/moku-labs/claude) | [🟢](https://github.com/moku-labs/claude/actions) | — | — | — | — | [0](https://github.com/moku-labs/claude/pulls) | — |
 | [common](https://github.com/moku-labs/common) | [🟢](https://github.com/moku-labs/common/actions) | [🟢](https://github.com/moku-labs/common/actions/workflows/publish.yml) | [v0.3.13](https://github.com/moku-labs/common/releases/tag/v0.3.13) | 0.3.13 | 0 | [0](https://github.com/moku-labs/common/pulls) | — |
 | [core](https://github.com/moku-labs/core) | [🟢](https://github.com/moku-labs/core/actions) | [🟢](https://github.com/moku-labs/core/actions/workflows/publish.yml) | [v1.7.6](https://github.com/moku-labs/core/releases/tag/v1.7.6) | 1.7.6 | 0 | [0](https://github.com/moku-labs/core/pulls) | — |
 | [demos](https://github.com/moku-labs/demos) | [🟢](https://github.com/moku-labs/demos/actions) | — | — | — | — | [1 (1 bot)](https://github.com/moku-labs/demos/pulls) | — |
 | [editor](https://github.com/moku-labs/editor) | [🟢](https://github.com/moku-labs/editor/actions) | [🟢](https://github.com/moku-labs/editor/actions/workflows/publish.yml) | [v0.10.37](https://github.com/moku-labs/editor/releases/tag/v0.10.37) | 0.10.37 | 0 | [0](https://github.com/moku-labs/editor/pulls) | — |
-| [game](https://github.com/moku-labs/game) | [🟢](https://github.com/moku-labs/game/actions) | [🟢](https://github.com/moku-labs/game/actions/workflows/publish.yml) | [v0.15.282](https://github.com/moku-labs/game/releases/tag/v0.15.282) | 0.15.282 | 0 | [1](https://github.com/moku-labs/game/pulls) | — |
-| [native](https://github.com/moku-labs/native) | [🟢](https://github.com/moku-labs/native/actions) | [🟢](https://github.com/moku-labs/native/actions/workflows/publish.yml) | [v0.3.33](https://github.com/moku-labs/native/releases/tag/v0.3.33) | 0.3.33 | 0 | [1](https://github.com/moku-labs/native/pulls) | — |
+| [game](https://github.com/moku-labs/game) | [🟢](https://github.com/moku-labs/game/actions) | [🟢](https://github.com/moku-labs/game/actions/workflows/publish.yml) | [v0.15.283](https://github.com/moku-labs/game/releases/tag/v0.15.283) | 0.15.283 | 0 | [0](https://github.com/moku-labs/game/pulls) | native 0.3.33 |
+| [native](https://github.com/moku-labs/native) | [🟢](https://github.com/moku-labs/native/actions) | [🟢](https://github.com/moku-labs/native/actions/workflows/publish.yml) | [v0.3.34](https://github.com/moku-labs/native/releases/tag/v0.3.34) | 0.3.34 | 0 | [0](https://github.com/moku-labs/native/pulls) | — |
 | [room](https://github.com/moku-labs/room) | [🟢](https://github.com/moku-labs/room/actions) | [🟢](https://github.com/moku-labs/room/actions/workflows/publish.yml) | [v0.8.18](https://github.com/moku-labs/room/releases/tag/v0.8.18) | 0.8.18 | 0 | [0](https://github.com/moku-labs/room/pulls) | — |
 | [site](https://github.com/moku-labs/site) | [🟢](https://github.com/moku-labs/site/actions) | — | — | — | — | [1 (1 red, 1 bot)](https://github.com/moku-labs/site/pulls) | ai 0.16.19, ci 1.5.10, editor 0.10.27, game 0.15.220, native 0.3.19, system 0.3.8, worker 0.20.11, web 2.4.29 |
 | [system](https://github.com/moku-labs/system) | [🟢](https://github.com/moku-labs/system/actions) | [🟢](https://github.com/moku-labs/system/actions/workflows/publish.yml) | [v0.3.11](https://github.com/moku-labs/system/releases/tag/v0.3.11) | 0.3.11 | 0 | [0](https://github.com/moku-labs/system/pulls) | — |
@@ -26,6 +26,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 **Waits for a person**
 
 - [analytics](https://github.com/moku-labs/analytics): PR #22 has red checks
+- [demos](https://github.com/moku-labs/demos): PR #101 is green and not merged
 - [site](https://github.com/moku-labs/site): PR #90 has red checks
 
 <details>
@@ -41,7 +42,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | @playwright/test | 1.64.1 | 1.66.1 | 3 | editor 1.63.0, room 1.61.0 |
 | @types/bun | 1.4.2 | 1.5.0 | 13 | ci 1.3.14 |
 | eslint | 9.39.3 | 10.17.0 | 11 | core 9 |
-| eslint-plugin-jsdoc | 62.6.0 | 65.12.0 | 13 | analytics 65.1.0, site 65.1.0 |
+| eslint-plugin-jsdoc | 62.6.0 | 65.12.1 | 13 | analytics 65.1.0, site 65.1.0 |
 | globals | 17.4.0 | 17.15.1 | 11 | core 17.3.0 |
 | happy-dom | 20.14.5 | 21.0.4 | 2 | web 20.9.0 |
 | pixi.js | 8.22.0 | 8.24.0 | 3 | analytics 8.23.0 |
