@@ -42,7 +42,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | @playwright/test | 1.64.1 | 1.66.1 | 3 | editor 1.63.0, room 1.61.0 |
 | @types/bun | 1.4.2 | 1.5.0 | 13 | ci 1.3.14 |
 | eslint | 9.39.3 | 10.17.0 | 11 | core 9 |
-| eslint-plugin-jsdoc | 62.6.0 | 65.12.2 | 13 | analytics 65.1.0, site 65.1.0 |
+| eslint-plugin-jsdoc | 62.6.0 | 65.12.3 | 13 | analytics 65.1.0, site 65.1.0 |
 | globals | 17.4.0 | 17.15.1 | 11 | core 17.3.0 |
 | happy-dom | 20.14.5 | 21.0.4 | 2 | web 20.9.0 |
 | pixi.js | 8.22.0 | 8.24.0 | 3 | analytics 8.23.0 |
@@ -81,7 +81,7 @@ The table is written by a workflow every 15 minutes, from `moku-release fleet` o
 | preact | editor | 10.29.8 | 11.3.0 |
 | preact | site | 10.29.2 | 11.3.0 |
 | preact-render-to-string | site | 6.6.0 | 6.8.4 |
-| satori | web | 0.19.1 | 0.67.2 |
+| satori | web | 0.19.1 | 0.67.3 |
 | sharp | ai | 0.35.5 | 0.35.6 |
 | shiki | web | 3.22.0 | 4.8.3 |
 | unified | web | 11.0.5 | 11.0.6 |
